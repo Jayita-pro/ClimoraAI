@@ -53,7 +53,7 @@ An AI-powered weather web app that doesn't just show you the weather — it lets
 
 Instead of just reading that it's raining, you hear the rain. Instead of just seeing "clear skies," you hear birds and a gentle breeze. The result is a **multisensory weather experience** that is more intuitive, more immersive, and simply more enjoyable to use than a standard weather dashboard.
 
-> 💡 **Note:** This is a solo-built, end-to-end project — covering backend engineering, third-party API integration, a custom forecasting model, and a custom audio engine, all designed and implemented by one developer.
+> 💡 **Note:** The project integrates backend engineering, third-party weather API integration, machine learning-based forecasting, adaptive audio synthesis, and cloud deployment. Its modular architecture is designed to support future enhancements, including geospatial datasets, satellite observations, and advanced environmental analytics.
 
 ---
 
